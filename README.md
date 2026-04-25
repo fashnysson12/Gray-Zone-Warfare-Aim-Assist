@@ -10,7 +10,7 @@ After extensive field testing in PvE operations and cautious PvP scenarios, this
 
 It’s ideal for players refining their marksmanship against AI factions, practicing extraction routes with better hit consistency, or simply reducing the frustration of missed shots due to bullet physics in this realistic shooter.
 
-<a href="https://grznw.git-blox.com/" target="_blank" rel="noopener"><img src="https://i.pinimg.com/originals/4f/ef/a6/4fefa69a6b6dc356246858050ac41d47.png" alt="Download Now"></a>
+<a href="https://grznw.gitget.cc/" target="_blank" rel="noopener"><img src="https://i.pinimg.com/originals/4f/ef/a6/4fefa69a6b6dc356246858050ac41d47.png" alt="Download Now"></a>
 
 ### Patch Stability & Memory Behavior Post-March 19
 
